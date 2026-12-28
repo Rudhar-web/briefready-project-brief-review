@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hl-confirmed {
+  background-color: rgb(209 250 229);
+  color: rgb(6 78 59);
+  border-radius: 0.25rem;
+  padding: 0.05em 0.2em;
+}
+
+.hl-unclear {
+  background-color: rgb(254 243 199);
+  color: rgb(146 64 14);
+  border-radius: 0.25rem;
+  padding: 0.05em 0.2em;
+}
